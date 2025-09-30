@@ -1238,6 +1238,17 @@
                 "regex"
             ],
             "url": "https://extendsclass.com/regex-tester.html"
+        },
+        {
+            "title": "Pyrexp",
+            "image": "pyrexp.png",
+            "content": [
+                "Create and test regular expressions with a visualizer."
+            ],
+            "tags": [
+                "regex"
+            ],
+            "url": "https://pythonium.net/regex"
         }
     ]
 }
